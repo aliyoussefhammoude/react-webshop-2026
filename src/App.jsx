@@ -4,7 +4,7 @@ import SearchUI from './SearchUI'
 function App() {
 	return (
 		<>
-			<h1>Träning på Debounce</h1>
+			<h1>Träning på Debounce med Ali</h1>
 			<SearchUI></SearchUI>
 		</>
 	)
